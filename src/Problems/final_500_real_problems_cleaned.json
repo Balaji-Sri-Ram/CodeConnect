@@ -6490,5 +6490,17 @@
     ],
     "input": "3 20 3 3\n1 2 3\n100 200 300\n1 2 1 1\n2 1 2 2\n1 3 1 1",
     "output": "300\n600\n320"
+  },
+  {
+    "title": "Ugly Number III",
+    "description": "An ugly number is a positive integer that is divisible by a, b, or c.\n\nGiven four integers n, a, b, and c, return the nth ugly number.\n\nAn ugly number is defined as a positive integer divisible by at least one of the integers a, b, or c. The numbers in the sequence are considered in increasing order, and duplicate values are counted only once.\n\nInput:\nThe first line contains four integers n, a, b, and c, representing the position of the ugly number and the three divisors.\n\nOutput:\nPrint the nth ugly number.\n\nConstraints:\n1 <= n <= 1000000000\n1 <= a, b, c <= 1000000000",
+    "difficulty": "Medium",
+    "topics": [
+      "Math",
+      "Binary Search",
+      "Number Theory"
+    ],
+    "input": "5 2 3 5",
+    "output": "10"
   }
 ]
