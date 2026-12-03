@@ -6502,5 +6502,18 @@
     ],
     "input": "5 2 3 5",
     "output": "10"
+  },
+  {
+    "title": "Smallest String With Swaps",
+    "description": "You are given a string s, and an array pairs where pairs[i] = [a, b] indicates that you can swap the characters at indices a and b in the string.\n\nYou can perform any number of swaps using the given pairs. You may also swap characters indirectly by performing multiple allowed swaps.\n\nReturn the lexicographically smallest string that can be obtained after performing the allowed swaps.\n\nInput:\nThe first line contains a string s.\nThe second line contains an integer m, representing the number of allowed swap pairs.\nThe next m lines each contain two integers a and b, representing indices that can be swapped.\n\nOutput:\nPrint the lexicographically smallest string obtainable after performing the allowed swaps.\n\nConstraints:\n1 <= s.length <= 100000\n0 <= m <= 100000\n0 <= a, b < s.length\ns contains lowercase English letters.",
+    "difficulty": "Medium",
+    "topics": [
+      "String",
+      "Union Find",
+      "Sorting",
+      "Graph"
+    ],
+    "input": "dcab\n2\n0 3\n1 2",
+    "output": "bacd"
   }
 ]
