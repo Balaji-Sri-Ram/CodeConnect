@@ -6515,5 +6515,16 @@
     ],
     "input": "dcab\n2\n0 3\n1 2",
     "output": "bacd"
+  },
+  {
+    "title": "First Matching Character From Both Ends",
+    "description": "You are given a string s.\n\nFind the first character that appears at two positions that are equally far from the beginning and the end of the string.\n\nIn other words, find an index i such that s[i] == s[n - 1 - i], where n is the length of the string.\n\nCheck the positions starting from the outermost pair and move towards the center. Return the first matching character found. If no matching character exists, return an empty string.\n\nInput:\nThe first line contains a string s.\n\nOutput:\nPrint the first matching character found. If no matching character exists, print -1.\n\nConstraints:\n1 <= s.length <= 1000\ns consists of lowercase English letters.",
+    "difficulty": "Easy",
+    "topics": [
+      "String",
+      "Two Pointers"
+    ],
+    "input": "abccba",
+    "output": "a"
   }
 ]
