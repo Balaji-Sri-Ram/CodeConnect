@@ -6526,5 +6526,16 @@
     ],
     "input": "abccba",
     "output": "a"
+  },
+  {
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "description": "You are given a string hamsters consisting of characters 'H' and '.', where 'H' represents a hamster and '.' represents an empty cell.\n\nYou need to place food buckets in some of the empty cells so that every hamster has at least one food bucket adjacent to it. A bucket is adjacent to a hamster if it is immediately to its left or right.\n\nA single bucket can feed two hamsters if both are adjacent to it.\n\nReturn the minimum number of buckets required to feed all hamsters. If it is impossible to feed every hamster, return -1.\n\nInput:\nThe first line contains a string hamsters representing the arrangement of hamsters and empty cells.\n\nOutput:\nPrint the minimum number of food buckets required, or -1 if it is impossible.\n\nConstraints:\n1 <= hamsters.length <= 100000\nhamsters[i] is either 'H' or '.'",
+    "difficulty": "Medium",
+    "topics": [
+      "String",
+      "Greedy"
+    ],
+    "input": "H.H",
+    "output": "1"
   }
 ]
