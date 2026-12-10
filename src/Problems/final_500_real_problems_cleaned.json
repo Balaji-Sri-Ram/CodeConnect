@@ -6537,5 +6537,17 @@
     ],
     "input": "H.H",
     "output": "1"
+  },
+  {
+    "title": "Replace Elements in an Array",
+    "description": "You are given a 0-indexed array nums consisting of distinct positive integers.\n\nYou are also given a 2D integer array operations, where operations[i] = [oldValue, newValue].\n\nYou need to apply all operations in order. For each operation, replace the element in nums whose value equals oldValue with newValue.\n\nIt is guaranteed that oldValue exists in nums and newValue does not exist in nums at the time of the operation.\n\nReturn the resulting array after applying all operations.\n\nInput:\nThe first line contains two integers n and m, representing the size of nums and the number of operations.\nThe second line contains n space-separated integers representing nums.\nThe next m lines each contain two integers oldValue and newValue.\n\nOutput:\nPrint the resulting array after applying all operations.\n\nConstraints:\n1 <= n, m <= 100000\n1 <= nums[i], oldValue, newValue <= 1000000\nAll elements in nums are distinct.\nAll operations are valid.",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "Simulation"
+    ],
+    "input": "4 3\n1 2 4 6\n1 3\n4 7\n6 1",
+    "output": "3 2 7 1"
   }
 ]
