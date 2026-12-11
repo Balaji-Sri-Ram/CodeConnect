@@ -6549,5 +6549,17 @@
     ],
     "input": "4 3\n1 2 4 6\n1 3\n4 7\n6 1",
     "output": "3 2 7 1"
+  },
+  {
+    "title": "Subsequence After One Replacement",
+    "description": "You are given two strings s and t consisting of lowercase English letters.\n\nYou may choose at most one index in s and replace the character at that index with any lowercase English letter.\n\nYour task is to determine whether it is possible to make s a subsequence of t after performing at most one replacement.\n\nA string is a subsequence of another string if its characters appear in the same relative order, but they do not need to be consecutive.\n\nInput:\nThe first line contains a string s.\nThe second line contains a string t.\n\nOutput:\nPrint true if s can become a subsequence of t after at most one replacement. Otherwise, print false.\n\nConstraints:\n1 <= s.length <= 100000\n1 <= t.length <= 100000\ns and t consist only of lowercase English letters.",
+    "difficulty": "Medium",
+    "topics": [
+      "String",
+      "Two Pointers",
+      "Greedy"
+    ],
+    "input": "abc\naxc",
+    "output": "true"
   }
 ]
