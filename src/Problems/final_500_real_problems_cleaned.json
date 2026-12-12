@@ -6561,5 +6561,18 @@
     ],
     "input": "abc\naxc",
     "output": "true"
+  },
+  {
+    "title": "Maximum Product of Three Elements After One Replacement",
+    "description": "You are given an integer array nums containing at least three elements.\n\nYou can replace at most one element in the array with any integer value.\n\nYour task is to maximize the product of any three elements selected from the resulting array.\n\nReturn the maximum possible product of three elements after performing at most one replacement.\n\nInput:\nThe first line contains an integer n, representing the number of elements in the array.\nThe second line contains n space-separated integers representing nums.\n\nOutput:\nPrint the maximum product of any three elements after at most one replacement.\n\nConstraints:\n3 <= n <= 100000\n-100000 <= nums[i] <= 100000",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Sorting",
+      "Greedy",
+      "Math"
+    ],
+    "input": "5\n-10 -3 1 5 6",
+    "output": "3000000000000000"
   }
 ]
