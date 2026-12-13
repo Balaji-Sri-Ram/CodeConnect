@@ -6574,5 +6574,16 @@
     ],
     "input": "5\n-10 -3 1 5 6",
     "output": "3000000000000000"
+  },
+  {
+    "title": "Replace All Digits with Characters",
+    "description": "You are given a 0-indexed string s consisting of lowercase English letters and digits.\n\nYou need to replace every digit in the string with a character based on the previous character.\n\nFor each digit s[i], replace it with the character obtained by shifting the previous character s[i - 1] forward by the numeric value of the digit.\n\nFor example, if the previous character is 'a' and the digit is '2', the resulting character is 'c'.\n\nIt is guaranteed that every digit has a lowercase English letter immediately before it.\n\nReturn the modified string after replacing all digits.\n\nInput:\nThe first line contains a string s.\n\nOutput:\nPrint the modified string after replacing all digits.\n\nConstraints:\n1 <= s.length <= 1000\ns consists of lowercase English letters and digits.\nEvery digit has a lowercase English letter immediately before it.",
+    "difficulty": "Easy",
+    "topics": [
+      "String",
+      "Simulation"
+    ],
+    "input": "a1c1e1",
+    "output": "abcdef"
   }
 ]
