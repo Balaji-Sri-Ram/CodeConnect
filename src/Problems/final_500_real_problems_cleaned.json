@@ -6597,5 +6597,17 @@
     ],
     "input": "5\n1 2 3 1 2",
     "output": "4"
+  },
+  {
+    "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+    "description": "You are given an integer array nums.\n\nYou are allowed to change at most one element of the array to any integer value.\n\nYour task is to find the maximum length of a contiguous subarray that can form an arithmetic sequence after performing at most one replacement.\n\nAn arithmetic sequence is a sequence in which the difference between every pair of consecutive elements is the same.\n\nReturn the maximum possible length of such a subarray.\n\nInput:\nThe first line contains an integer n, representing the size of the array.\nThe second line contains n space-separated integers representing nums.\n\nOutput:\nPrint the maximum length of a contiguous arithmetic subarray after at most one replacement.\n\nConstraints:\n2 <= n <= 100000\n-1000000000 <= nums[i] <= 1000000000",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Dynamic Programming",
+      "Greedy"
+    ],
+    "input": "5\n1 3 5 8 9",
+    "output": "5"
   }
 ]
