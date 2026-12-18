@@ -6609,5 +6609,18 @@
     ],
     "input": "5\n1 3 5 8 9",
     "output": "5"
+  },
+  {
+    "title": "Find All Groups of Farmland",
+    "description": "You are given an m x n binary matrix land, where 0 represents a forest cell and 1 represents a farmland cell.\n\nFarmland groups are rectangular areas of connected farmland cells. Each group is separated from other groups, and no two groups share an edge.\n\nYour task is to find the coordinates of every farmland group.\n\nFor each group, return four integers [r1, c1, r2, c2], where (r1, c1) represents the top-left corner and (r2, c2) represents the bottom-right corner.\n\nInput:\nThe first line contains two integers m and n, representing the number of rows and columns.\nThe next m lines contain n space-separated integers representing the land matrix.\n\nOutput:\nPrint the number of farmland groups, followed by four integers representing the coordinates of each group on a separate line.\n\nConstraints:\n1 <= m, n <= 1000\nland[i][j] is either 0 or 1.\nEach farmland group forms a rectangle.\nNo two farmland groups are adjacent.",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Matrix",
+      "Depth-First Search",
+      "Breadth-First Search"
+    ],
+    "input": "3 3\n1 0 0\n0 1 1\n0 1 1",
+    "output": "2\n0 0 0 0\n1 1 2 2"
   }
 ]
