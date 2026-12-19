@@ -6622,5 +6622,17 @@
     ],
     "input": "3 3\n1 0 0\n0 1 1\n0 1 1",
     "output": "2\n0 0 0 0\n1 1 2 2"
+  },
+  {
+    "title": "Daily Temperatures",
+    "description": "You are given an array of integers temperatures representing the daily temperatures.\n\nFor each day, determine how many days you would have to wait until a warmer temperature occurs. If there is no future day with a warmer temperature, store 0 for that day.\n\nReturn an array answer where answer[i] represents the number of days you must wait after day i to get a warmer temperature.\n\nInput:\nThe first line contains an integer n, representing the number of days.\nThe second line contains n space-separated integers representing daily temperatures.\n\nOutput:\nPrint n space-separated integers representing the waiting days for each day.\n\nConstraints:\n1 <= n <= 100000\n30 <= temperatures[i] <= 100",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Stack",
+      "Monotonic Stack"
+    ],
+    "input": "8\n73 74 75 71 69 72 76 73",
+    "output": "1 1 4 2 1 1 0 0"
   }
 ]
