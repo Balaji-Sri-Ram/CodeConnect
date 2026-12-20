@@ -6634,5 +6634,16 @@
     ],
     "input": "8\n73 74 75 71 69 72 76 73",
     "output": "1 1 4 2 1 1 0 0"
+  },
+  {
+    "title": "Check If String Is a Prefix of Array",
+    "description": "You are given a string s and an array of strings words.\n\nDetermine whether s is a prefix string of words.\n\nA string is called a prefix string of words if it can be formed by concatenating the first k strings from words, where k is between 1 and words.length.\n\nReturn true if s is a prefix string of words. Otherwise, return false.\n\nInput:\nThe first line contains a string s.\nThe second line contains an integer n, representing the number of strings in words.\nThe next n lines contain one string each.\n\nOutput:\nPrint true if s is a prefix string of words. Otherwise, print false.\n\nConstraints:\n1 <= s.length <= 1000\n1 <= words.length <= 1000\n1 <= words[i].length <= 20\ns and words[i] consist of lowercase English letters.",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "String"
+    ],
+    "input": "iloveleetcode\n4\ni\nlove\nleetcode\napples",
+    "output": "true"
   }
 ]
