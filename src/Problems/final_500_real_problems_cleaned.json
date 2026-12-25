@@ -6669,5 +6669,17 @@
     ],
     "input": "10",
     "output": "3"
+  },
+  {
+    "title": "Bulb Switcher II",
+    "description": "There is a room with n bulbs numbered from 1 to n, all initially turned on.\n\nYou must perform exactly presses button presses. On each press, you can choose one of four buttons:\n\n1. Flip all the bulbs.\n2. Flip bulbs with even numbers.\n3. Flip bulbs with odd numbers.\n4. Flip bulbs whose numbers are of the form 3k + 1, where k = 0, 1, 2, ...\n\nEach button press toggles the selected bulbs between on and off.\n\nReturn the number of different possible configurations of the n bulbs after exactly presses button presses.\n\nInput:\nThe first line contains two integers n and presses, representing the number of bulbs and the number of button presses.\n\nOutput:\nPrint the number of distinct bulb configurations possible.\n\nConstraints:\n1 <= n <= 1000\n0 <= presses <= 1000",
+    "difficulty": "Medium",
+    "topics": [
+      "Math",
+      "Bit Manipulation",
+      "Brainteaser"
+    ],
+    "input": "3 1",
+    "output": "4"
   }
 ]
