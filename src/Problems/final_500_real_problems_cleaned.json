@@ -6681,5 +6681,17 @@
     ],
     "input": "3 1",
     "output": "4"
+  },
+  {
+    "title": "Maximum Bags With Full Capacity of Rocks",
+    "description": "You are given two 0-indexed integer arrays capacity and rocks, both of length n.\n\nThe ith bag can hold capacity[i] rocks, and currently contains rocks[i] rocks. You are also given an integer additionalRocks representing the number of extra rocks you can place into the bags.\n\nYou can distribute the additional rocks among the bags in any way.\n\nReturn the maximum number of bags that can be filled completely.\n\nInput:\nThe first line contains two integers n and additionalRocks, representing the number of bags and the available extra rocks.\nThe second line contains n space-separated integers representing capacity.\nThe third line contains n space-separated integers representing rocks.\n\nOutput:\nPrint the maximum number of bags that can be filled completely.\n\nConstraints:\n1 <= n <= 5 * 10^4\n1 <= capacity[i] <= 10^9\n0 <= rocks[i] <= capacity[i]\n0 <= additionalRocks <= 10^9",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Greedy",
+      "Sorting"
+    ],
+    "input": "4 2\n2 3 4 5\n1 2 4 4",
+    "output": "3"
   }
 ]
