@@ -6693,5 +6693,18 @@
     ],
     "input": "4 2\n2 3 4 5\n1 2 4 4",
     "output": "3"
+  },
+  {
+    "title": "Maximum Profit from Valid Topological Order in DAG",
+    "description": "You are given an integer n representing the number of nodes in a directed acyclic graph (DAG). The nodes are numbered from 1 to n.\n\nYou are also given a 2D integer array edges, where edges[i] = [u, v] represents a directed edge from node u to node v. You are given an integer array values, where values[i] represents the value of node i.\n\nA valid ordering of the nodes is a permutation of all nodes such that for every directed edge u -> v, node u appears before node v.\n\nThe profit of an ordering is calculated by multiplying the position of each node in the ordering by its value and summing all these products.\n\nFind the maximum possible profit among all valid topological orderings.\n\nInput:\nThe first line contains two integers n and m, representing the number of nodes and edges.\nThe second line contains n space-separated integers representing node values.\nThe next m lines contain two integers u and v representing directed edges.\n\nOutput:\nPrint the maximum possible profit among all valid topological orderings.\n\nConstraints:\n1 <= n <= 22\n0 <= m <= n * (n - 1) / 2\n1 <= values[i] <= 100000\nThe graph is a directed acyclic graph.",
+    "difficulty": "Hard",
+    "topics": [
+      "Dynamic Programming",
+      "Bit Manipulation",
+      "Graph",
+      "Topological Sorting"
+    ],
+    "input": "3 2\n1 2 3\n1 3\n2 3",
+    "output": "13"
   }
 ]
