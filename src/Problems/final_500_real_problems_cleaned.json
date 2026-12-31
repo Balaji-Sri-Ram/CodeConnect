@@ -6706,5 +6706,17 @@
     ],
     "input": "3 2\n1 2 3\n1 3\n2 3",
     "output": "13"
+  },
+  {
+    "title": "Find Center of Star Graph",
+    "description": "You are given an undirected star graph consisting of n nodes labeled from 1 to n. A star graph is a graph where there is one center node connected to every other node.\n\nYou are given a 2D integer array edges, where each edges[i] = [u, v] represents an undirected edge connecting nodes u and v.\n\nReturn the center node of the star graph.\n\nInput:\nThe first line contains two integers n and m, representing the number of nodes and edges.\nThe next m lines contain two integers u and v representing an edge between nodes u and v.\n\nOutput:\nPrint the label of the center node.\n\nConstraints:\n3 <= n <= 100000\nedges.length == n - 1\n1 <= u, v <= n\nAll edges are valid and form a star graph.",
+    "difficulty": "Easy",
+    "topics": [
+      "Graph",
+      "Array",
+      "Hash Table"
+    ],
+    "input": "4 3\n1 2\n2 3\n4 2",
+    "output": "2"
   }
 ]
