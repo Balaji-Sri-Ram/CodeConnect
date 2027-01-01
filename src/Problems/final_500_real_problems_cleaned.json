@@ -6718,5 +6718,16 @@
     ],
     "input": "4 3\n1 2\n2 3\n4 2",
     "output": "2"
+  },
+  {
+    "title": "First Bad Version",
+    "description": "You are given an integer n representing the total number of software versions, numbered from 1 to n.\n\nYou are also given an API isBadVersion(version), which returns true if a version is bad and false otherwise.\n\nAll versions after the first bad version are also considered bad.\n\nYour task is to find the first bad version that causes all subsequent versions to fail.\n\nYou must minimize the number of API calls used to identify the first bad version.\n\nInput:\nThe first line contains two integers n and bad, representing the total number of versions and the first bad version.\n\nOutput:\nPrint the first bad version.\n\nConstraints:\n1 <= bad <= n <= 2147483647",
+    "difficulty": "Easy",
+    "topics": [
+      "Binary Search",
+      "Interactive"
+    ],
+    "input": "5 4",
+    "output": "4"
   }
 ]
